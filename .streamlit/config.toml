@@ -1,0 +1,12 @@
+# Local-only application: documents are confidential.
+[server]
+# Listen on this computer only. Without this, Streamlit accepts connections from the whole network.
+address = "127.0.0.1"
+headless = false
+enableXsrfProtection = true
+# Only small JSON rule files are ever uploaded (keyword import).
+maxUploadSize = 10
+
+[browser]
+# No usage statistics are sent anywhere.
+gatherUsageStats = false

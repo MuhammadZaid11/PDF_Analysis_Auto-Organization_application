@@ -1,0 +1,82 @@
+{
+  "_help": "Edit keywords here, then click 'Reload configuration' in the dashboard. A keyword is either a plain string or an object: {\"term\": \"SD-PMS\", \"weight\": 2, \"aliases\": [\"SD PMS\"]}. Hyphens, underscores, slashes and spaces inside a phrase are treated as equivalent; matching ignores case and whole-word only. 'exclusions' are phrases that suppress a category when present. REVIEW_REQUIRED and PROCESSING_ERROR are system categories and must stay (no keywords).",
+  "categories": {
+    "SDPMS_PROJECT": {
+      "description": "SD-PMS projects and development schemes",
+      "weight": 1.0,
+      "keywords": [
+        { "term": "SD-PMS", "aliases": ["SD PMS", "Sindh Development Portfolio Management System"] },
+        "SDPMS",
+        "development portfolio",
+        "development scheme",
+        "PC-I",
+        "PC-II",
+        "PC-III",
+        "PC-IV",
+        "PC-V",
+        "project approval",
+        "scheme monitoring",
+        "development project"
+      ],
+      "exclusions": []
+    },
+    "FINANCE_BUDGET": {
+      "description": "Budget and financial documents",
+      "weight": 1.0,
+      "keywords": [
+        "budget allocation",
+        "budget release",
+        "financial analysis",
+        "financial progress",
+        "fund utilization",
+        "expenditure",
+        "revised estimate",
+        "cost estimate"
+      ],
+      "exclusions": []
+    },
+    "PROCUREMENT": {
+      "description": "Procurement and contract documents",
+      "weight": 1.0,
+      "keywords": [
+        "procurement",
+        "tender",
+        "bidding document",
+        "request for proposal",
+        "contract award",
+        "technical bid",
+        "financial bid"
+      ],
+      "exclusions": []
+    },
+    "POLICY_GUIDELINES": {
+      "description": "Government policies and guidelines",
+      "weight": 1.0,
+      "keywords": [
+        "government guidelines",
+        "policy guidelines",
+        "standard operating procedure",
+        "SOP",
+        "rules of business",
+        "departmental procedure"
+      ],
+      "exclusions": []
+    },
+    "REVIEW_REQUIRED": {
+      "description": "Ambiguous, weak, conflicting or unmatched documents that need a human decision",
+      "keywords": []
+    },
+    "PROCESSING_ERROR": {
+      "description": "Documents that could not be processed (corrupted, password-protected, unreadable)",
+      "keywords": []
+    }
+  },
+  "minimum_keyword_matches": 1,
+  "require_manual_review_for_ambiguous_matches": true,
+  "ambiguity_ratio": 0.8,
+  "weak_score_threshold": 1.0,
+  "evidence": {
+    "snippet_chars": 160,
+    "max_snippets_per_category": 3
+  }
+}

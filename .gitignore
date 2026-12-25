@@ -1,0 +1,24 @@
+# Secrets and local settings
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Generated, potentially confidential content
+data/*.db
+data/*.db-*
+data/app_settings.json
+data/config_backups/
+*.broken_*
+reports/
+logs/
+organized/
+*.log
+
+# Never commit source documents or analysis output
+*.pdf
+SDPMS/
+PDF-Analysis-Output/
